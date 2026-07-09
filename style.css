@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+}
+
+.bg {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+
+.foo {
+    position: absolute;
+    left: 500px;
+    top: 220px;
+    transition: 1s;
+}
+
+.butterfly {
+    position: absolute;
+    width: 80px;
+    transition: 1s;
+}
+
+.butterfly:nth-child(4) {
+    left: 100px;
+    top: 100px;
+}
+
+.butterfly:nth-child(5) {
+    left: 300px;
+    top: 400px;
+}
+
+.butterfly:nth-child(6) {
+    left: 700px;
+    top: 100px;
+}
+
+#front {
+    pointer-events: none;
+}
+
+p {
+    position: absolute;
+    left: 330px;
+    top: 20px;
+    font-size: 30px;
+    z-index: 10;
+}
